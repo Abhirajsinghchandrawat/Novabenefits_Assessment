@@ -1,0 +1,26 @@
+arrival_order,client_id,client_name,insurer,arrival_date,lives,hr_template_selected,hr_template_dispatch_date,hr_template_eligible,effective_error_rate,initial_clean_records,initial_caught_errors,initial_missed_errors,initial_total_errors,ecards_by_deadline,missed_deadline_lives,coverage_pct,not_yet_arrived,awaiting_validation,awaiting_hr_correction,awaiting_insurer_endorsement,awaiting_ecard_generation,insurer_rejected_in_hr_loop
+1,D,Client D,Insurer 3,2027-02-15,950,False,,False,0.15,807,114,29,143,950,0,1.0,0,0,0,0,0,0
+2,E,Client E,Insurer 1,2027-02-16,650,False,,False,0.15,552,78,20,98,650,0,1.0,0,0,0,0,0,0
+3,F,Client F,Insurer 1,2027-02-17,900,False,,False,0.15,765,108,27,135,900,0,1.0,0,0,0,0,0,0
+4,G,Client G,Insurer 1,2027-02-18,1150,False,,False,0.15,977,138,35,173,1150,0,1.0,0,0,0,0,0,0
+5,H,Client H,Insurer 2,2027-02-19,800,False,,False,0.15,680,96,24,120,800,0,1.0,0,0,0,0,0,0
+6,I,Client I,Insurer 4,2027-02-22,1000,False,,False,0.15,850,120,30,150,1000,0,1.0,0,0,0,0,0,0
+7,J,Client J,Insurer 4,2027-02-23,800,False,,False,0.15,680,96,24,120,800,0,1.0,0,0,0,0,0,0
+8,K,Client K,Insurer 3,2027-02-24,1000,False,,False,0.15,850,120,30,150,1000,0,1.0,0,0,0,0,0,0
+9,L,Client L,Insurer 4,2027-02-25,850,False,,False,0.15,722,102,26,128,850,0,1.0,0,0,0,0,0,0
+10,M,Client M,Insurer 4,2027-02-26,700,False,,False,0.15,595,84,21,105,700,0,1.0,0,0,0,0,0,0
+11,N,Client N,Insurer 3,2027-02-27,600,False,,False,0.15,510,72,18,90,600,0,1.0,0,0,0,0,0,0
+12,O,Client O,Insurer 3,2027-03-01,500,False,,False,0.15,425,60,15,75,500,0,1.0,0,0,0,0,0,0
+13,P,Client P,Insurer 2,2027-03-02,750,False,,False,0.15,637,90,23,113,750,0,1.0,0,0,0,0,0,0
+14,Q,Client Q,Insurer 2,2027-03-03,400,False,,False,0.15,340,48,12,60,400,0,1.0,0,0,0,0,0,0
+15,R,Client R,Insurer 2,2027-03-04,1100,False,,False,0.15,935,132,33,165,1100,0,1.0,0,0,0,0,0,0
+16,S,Client S,Insurer 1,2027-03-05,1050,False,,False,0.15,892,126,32,158,1050,0,1.0,0,0,0,0,0,0
+17,T,Client T,Insurer 3,2027-03-06,900,False,,False,0.15,765,108,27,135,900,0,1.0,0,0,0,0,0,0
+18,U,Client U,Insurer 4,2027-03-09,450,False,,False,0.15,382,54,14,68,450,0,1.0,0,0,0,0,0,0
+19,V,Client V,Insurer 3,2027-03-10,1100,False,,False,0.15,935,132,33,165,1100,0,1.0,0,0,0,0,0,0
+20,W,Client W,Insurer 4,2027-03-11,700,False,,False,0.15,595,84,21,105,700,0,1.0,0,0,0,0,0,0
+21,X,Client X,Insurer 3,2027-03-12,550,False,,False,0.15,467,66,17,83,550,0,1.0,0,0,0,0,0,0
+22,Y,Client Y,Insurer 1,2027-03-13,1100,False,,False,0.15,935,132,33,165,1100,0,1.0,0,0,0,0,0,0
+23,A,Client A,Insurer 2,2027-03-18,12000,False,,False,0.15,10200,1440,360,1800,10200,1800,0.85,0,1370,0,430,0,0
+24,B,Client B,Insurer 1,2027-03-20,9000,False,,False,0.15,7650,1080,270,1350,3510,5490,0.39,0,727,369,4286,0,108
+25,C,Client C,Insurer 2,2027-03-22,6000,False,,False,0.15,5100,720,180,900,0,6000,0.0,0,4101,228,1671,0,0

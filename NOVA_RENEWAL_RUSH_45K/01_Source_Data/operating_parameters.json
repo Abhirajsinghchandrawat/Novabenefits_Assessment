@@ -1,0 +1,94 @@
+{
+  "metadata": {
+    "project": "Nova Renewal Rush 45K",
+    "primary_source": "Founder_s_Office_Assignment.pdf (Pages 1-8)",
+    "execution_spec": "MASTER_Instruction.md (Sections 1-18)",
+    "currency": "INR"
+  },
+  "timeline": {
+    "simulation_start_date": "2027-02-15",
+    "simulation_start_weekday": "Monday",
+    "policy_start_date": "2027-04-01",
+    "policy_start_weekday": "Thursday",
+    "contract_billing_end_date": "2027-03-31",
+    "total_simulation_calendar_days": 46
+  },
+  "portfolio": {
+    "expected_client_count": 25,
+    "expected_total_lives": 45000,
+    "valid_insurers": [
+      "Insurer 1",
+      "Insurer 2",
+      "Insurer 3",
+      "Insurer 4"
+    ],
+    "abc_annual_brokerage_exposure_inr": 12000000
+  },
+  "permanent_operations": {
+    "permanent_associates": 6,
+    "productivity_per_associate_per_working_day": 300,
+    "initial_daily_capacity": 1800,
+    "working_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "sunday_processing_enabled": false,
+    "same_day_validation_and_upload": true,
+    "queue_discipline": "FIFO"
+  },
+  "data_quality_and_rework": {
+    "initial_error_rate": 0.15,
+    "error_detection_rate": 0.80,
+    "derived_initial_clean_share": 0.85,
+    "derived_initial_caught_error_share": 0.12,
+    "derived_initial_missed_error_share": 0.03,
+    "hr_correction_tat_calendar_days": 3,
+    "rework_error_rate_on_revalidation": 0.0
+  },
+  "insurer_processing": {
+    "upload_to_endorsement_tat_calendar_days": 4,
+    "endorsement_to_ecard_tat_calendar_days": 1,
+    "insurer_uses_calendar_days_including_sunday": true
+  },
+  "levers": {
+    "contract_associates": {
+      "default_hired_count": 0,
+      "max_hiring_limit": 10,
+      "productive_lead_time_calendar_days": 5,
+      "ramp_up_working_days": 6,
+      "ramp_up_productivity_multiplier": 0.50,
+      "full_productivity_multiplier": 1.00,
+      "base_full_productivity_per_working_day": 300,
+      "cost_per_associate_per_working_day_inr": 1800,
+      "billing_start_rule": "first_productive_working_day",
+      "billing_end_date": "2027-03-31"
+    },
+    "hr_validation_template": {
+      "max_clients_limit": 5,
+      "min_lead_time_calendar_days_before_arrival": 7,
+      "earliest_dispatch_date": "2027-02-15",
+      "eligible_client_error_rate": 0.06,
+      "derived_template_clean_share": 0.94,
+      "derived_template_caught_error_share": 0.048,
+      "derived_template_missed_error_share": 0.012
+    },
+    "bulk_validation_automation": {
+      "enabled_by_default": false,
+      "earliest_build_start_date": "2027-03-01",
+      "build_duration_working_days": 10,
+      "post_automation_full_productivity_per_working_day": 450
+    }
+  },
+  "submission_constraints": {
+    "ceo_summary_exact_sentences": 5,
+    "part_c_max_pages": 3,
+    "part_c_max_slides": 6,
+    "part_d_explanation_max_pages": 1,
+    "submission_email": "hari_shankar@nova-benefits.com",
+    "submission_window_hours": 72
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "tests": [
+    {
+      "test": "Default inputs (recommended combined plan)",
+      "python_ecards": 44814,
+      "excel_ecards": 44814,
+      "daily_mismatches": 0,
+      "first_mismatches": [],
+      "audit_status": "ALL 26 CHECKS PASS",
+      "result": "PASS"
+    },
+    {
+      "test": "Permanent associates 6\u21928",
+      "python_ecards": 44870,
+      "excel_ecards": 44870,
+      "daily_mismatches": 0,
+      "first_mismatches": [],
+      "audit_status": "ALL 26 CHECKS PASS",
+      "result": "PASS"
+    },
+    {
+      "test": "Productivity 300\u2192250",
+      "python_ecards": 44814,
+      "excel_ecards": 44814,
+      "daily_mismatches": 0,
+      "first_mismatches": [],
+      "audit_status": "ALL 26 CHECKS PASS",
+      "result": "PASS"
+    },
+    {
+      "test": "Initial error 15%\u219220%",
+      "python_ecards": 44813,
+      "excel_ecards": 44813,
+      "daily_mismatches": 0,
+      "first_mismatches": [],
+      "audit_status": "ALL 26 CHECKS PASS",
+      "result": "PASS"
+    },
+    {
+      "test": "Detection 80%\u219290%",
+      "python_ecards": 44891,
+      "excel_ecards": 44891,
+      "daily_mismatches": 0,
+      "first_mismatches": [],
+      "audit_status": "ALL 26 CHECKS PASS",
+      "result": "PASS"
+    },
+    {
+      "test": "Endorsement TAT 4\u21923",
+      "python_ecards": 44814,
+      "excel_ecards": 44814,
+      "daily_mismatches": 0,
+      "first_mismatches": [],
+      "audit_status": "ALL 26 CHECKS PASS",
+      "result": "PASS"
+    },
+    {
+      "test": "HR correction TAT 3\u21922",
+      "python_ecards": 44835,
+      "excel_ecards": 44835,
+      "daily_mismatches": 0,
+      "first_mismatches": [],
+      "audit_status": "ALL 26 CHECKS PASS",
+      "result": "PASS"
+    },
+    {
+      "test": "Contract associates 4\u21925",
+      "python_ecards": 44854,
+      "excel_ecards": 44854,
+      "daily_mismatches": 0,
+      "first_mismatches": [],
+      "audit_status": "ALL 26 CHECKS PASS",
+      "result": "PASS"
+    },
+    {
+      "test": "Automation productivity 450\u2192500",
+      "python_ecards": 44855,
+      "excel_ecards": 44855,
+      "daily_mismatches": 0,
+      "first_mismatches": [],
+      "audit_status": "ALL 26 CHECKS PASS",
+      "result": "PASS"
+    },
+    {
+      "test": "Client A lives 12,000\u219213,000",
+      "python_ecards": 45754,
+      "excel_ecards": 45754,
+      "daily_mismatches": 0,
+      "first_mismatches": [],
+      "audit_status": "ALL 26 CHECKS PASS",
+      "result": "PASS"
+    },
+    {
+      "test": "Client A arrival 18\u219219 Mar",
+      "python_ecards": 44555,
+      "excel_ecards": 44555,
+      "daily_mismatches": 0,
+      "first_mismatches": [],
+      "audit_status": "ALL 26 CHECKS PASS",
+      "result": "PASS"
+    },
+    {
+      "test": "HR template error 6%\u21928%",
+      "python_ecards": 44742,
+      "excel_ecards": 44742,
+      "daily_mismatches": 0,
+      "first_mismatches": [],
+      "audit_status": "ALL 26 CHECKS PASS",
+      "result": "PASS"
+    },
+    {
+      "test": "Automation off",
+      "python_ecards": 43343,
+      "excel_ecards": 43343,
+      "daily_mismatches": 0,
+      "first_mismatches": [],
+      "audit_status": "ALL 26 CHECKS PASS",
+      "result": "PASS"
+    },
+    {
+      "test": "Hiring decision on Tue 16 Feb (Sunday productive start)",
+      "python_ecards": 44814,
+      "excel_ecards": 44814,
+      "daily_mismatches": 0,
+      "first_mismatches": [],
+      "audit_status": "ALL 26 CHECKS PASS",
+      "result": "PASS"
+    },
+    {
+      "test": "Automation requested Sun 7 Mar",
+      "python_ecards": 44728,
+      "excel_ecards": 44728,
+      "daily_mismatches": 0,
+      "first_mismatches": [],
+      "audit_status": "ALL 26 CHECKS PASS",
+      "result": "PASS"
+    },
+    {
+      "test": "MULTI: perm 7, contract 10 on 20 Feb, error 18%, endorse TAT 3",
+      "python_ecards": 44912,
+      "excel_ecards": 44912,
+      "daily_mismatches": 0,
+      "first_mismatches": [],
+      "audit_status": "ALL 26 CHECKS PASS",
+      "result": "PASS"
+    },
+    {
+      "test": "Add new client Z (2,000 lives, 24 Mar, Insurer 4)",
+      "python_ecards": 46514,
+      "excel_ecards": 46514,
+      "daily_mismatches": 0,
+      "first_mismatches": [],
+      "audit_status": "ALL 26 CHECKS PASS",
+      "result": "PASS"
+    },
+    {
+      "test": "Restored defaults",
+      "python_ecards": 44814,
+      "excel_ecards": 44814,
+      "daily_mismatches": 0,
+      "first_mismatches": [],
+      "audit_status": "ALL 26 CHECKS PASS",
+      "result": "PASS"
+    }
+  ],
+  "formula_presence": {
+    "daily_cells_nonblank": 1610,
+    "all_metric_cells_are_formulas": true
+  },
+  "scenarios": [
+    {
+      "scenario": "1 Baseline",
+      "python": 31710,
+      "excel": 31710,
+      "match": true
+    },
+    {
+      "scenario": "2 Hiring only",
+      "python": 40997,
+      "excel": 40997,
+      "match": true
+    },
+    {
+      "scenario": "3 HR template only",
+      "python": 33173,
+      "excel": 33173,
+      "match": true
+    },
+    {
+      "scenario": "4 Automation only",
+      "python": 38692,
+      "excel": 38692,
+      "match": true
+    },
+    {
+      "scenario": "5 Hiring + HR template",
+      "python": 43343,
+      "excel": 43343,
+      "match": true
+    },
+    {
+      "scenario": "6 Hiring + automation",
+      "python": 44455,
+      "excel": 44455,
+      "match": true
+    },
+    {
+      "scenario": "7 HR template + automation",
+      "python": 40803,
+      "excel": 40803,
+      "match": true
+    },
+    {
+      "scenario": "8 Combined strategy",
+      "python": 44814,
+      "excel": 44814,
+      "match": true
+    },
+    {
+      "scenario": "8b Combined, hiring decided 5 days late (11 Mar)",
+      "python": 44614,
+      "excel": 44614,
+      "match": true
+    }
+  ],
+  "invalid_input_banner": "2 CHECK(S) FAILING \u2014 see AUDIT sheet",
+  "final_status": "ALL 26 CHECKS PASS",
+  "formula_error_scan_daily": 0,
+  "all_pass": true
+}

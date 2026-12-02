@@ -1,0 +1,26 @@
+client,lives,arrival,insurer,eligible_if_sent_15Feb,latest_dispatch_date,errors_at_15pct,errors_at_6pct,errors_avoided,standalone_marginal_lives_in_plan,selected
+D,950,2027-02-15,Insurer 3,False,INELIGIBLE (<7 days from 15 Feb),142,142,0,0,False
+E,650,2027-02-16,Insurer 1,False,INELIGIBLE (<7 days from 15 Feb),98,98,0,0,False
+F,900,2027-02-17,Insurer 1,False,INELIGIBLE (<7 days from 15 Feb),135,135,0,0,False
+G,1150,2027-02-18,Insurer 1,False,INELIGIBLE (<7 days from 15 Feb),172,172,0,0,False
+H,800,2027-02-19,Insurer 2,False,INELIGIBLE (<7 days from 15 Feb),120,120,0,0,False
+I,1000,2027-02-22,Insurer 4,True,2027-02-15,150,60,90,0,True
+J,800,2027-02-23,Insurer 4,True,2027-02-16,120,48,72,0,False
+K,1000,2027-02-24,Insurer 3,True,2027-02-17,150,60,90,0,False
+L,850,2027-02-25,Insurer 4,True,2027-02-18,128,51,77,0,False
+M,700,2027-02-26,Insurer 4,True,2027-02-19,105,42,63,0,False
+N,600,2027-02-27,Insurer 3,True,2027-02-20,90,36,54,0,False
+O,500,2027-03-01,Insurer 3,True,2027-02-22,75,30,45,0,False
+P,750,2027-03-02,Insurer 2,True,2027-02-23,112,45,67,0,False
+Q,400,2027-03-03,Insurer 2,True,2027-02-24,60,24,36,0,False
+R,1100,2027-03-04,Insurer 2,True,2027-02-25,165,66,99,0,False
+S,1050,2027-03-05,Insurer 1,True,2027-02-26,158,63,95,0,False
+T,900,2027-03-06,Insurer 3,True,2027-02-27,135,54,81,0,False
+U,450,2027-03-09,Insurer 4,True,2027-03-02,68,27,41,0,False
+V,1100,2027-03-10,Insurer 3,True,2027-03-03,165,66,99,0,False
+W,700,2027-03-11,Insurer 4,True,2027-03-04,105,42,63,1,True
+X,550,2027-03-12,Insurer 3,True,2027-03-05,82,33,49,1,False
+Y,1100,2027-03-13,Insurer 1,True,2027-03-06,165,66,99,3,False
+A,12000,2027-03-18,Insurer 2,True,2027-03-11,1800,720,1080,78,True
+B,9000,2027-03-20,Insurer 1,True,2027-03-13,1350,540,810,136,True
+C,6000,2027-03-22,Insurer 2,True,2027-03-15,900,360,540,191,True

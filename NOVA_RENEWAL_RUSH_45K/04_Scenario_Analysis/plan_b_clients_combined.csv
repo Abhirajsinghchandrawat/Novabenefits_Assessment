@@ -1,0 +1,3 @@
+client_id,client_name,insurer,arrival_date,total_lives,ecards_active_on_deadline,total_missed_lives,awaiting_hr_correction,awaiting_validation,awaiting_insurer_endorsement,awaiting_ecard_generation,insurer_rejected_in_hr_loop,not_yet_arrived
+B,Client B,Insurer 1,2027-03-20,9000,8909,91,0,0,91,0,0,0
+C,Client C,Insurer 2,2027-03-22,6000,5905,95,0,0,95,0,0,0

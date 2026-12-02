@@ -1,0 +1,8 @@
+record_id,employee_id,member_type,relation,full_name,date_of_birth,gender,department,verification_status
+EMP-1042-SELF,EMP-1042,EMPLOYEE,Self,Aarav Mehta,1994-08-14,Male,Engineering,VERIFIED
+EMP-1042-DEP1,EMP-1042,DEPENDENT,Spouse,Ira Mehta,1995-11-02,Female,Engineering,VERIFIED
+EMP-1042-DEP2,EMP-1042,DEPENDENT,Child,Kabir Mehta,2023-04-12,Male,Engineering,VERIFIED
+EMP-1087-SELF,EMP-1087,EMPLOYEE,Self,Priya Nair,1992-03-21,Female,Engineering,VERIFIED
+EMP-1087-DEP1,EMP-1087,DEPENDENT,Spouse,Rohan Nair,1991-06-10,Male,Engineering,VERIFIED
+EMP-1087-DEP2,EMP-1087,DEPENDENT,Child,Diya Nair,2021-09-15,Female,Engineering,VERIFIED
+EMP-1103-SELF,EMP-1103,EMPLOYEE,Self,Kabir Sharma,1996-12-05,Male,Product & Design,VERIFIED

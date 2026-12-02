@@ -1,0 +1,26 @@
+arrival_order,client_id,client_name,lives,arrival_date,pdf_day_label,insurer
+1,D,Client D,950,2027-02-15,Mon 15 Feb,Insurer 3
+2,E,Client E,650,2027-02-16,Tue 16 Feb,Insurer 1
+3,F,Client F,900,2027-02-17,Wed 17 Feb,Insurer 1
+4,G,Client G,1150,2027-02-18,Thu 18 Feb,Insurer 1
+5,H,Client H,800,2027-02-19,Fri 19 Feb,Insurer 2
+6,I,Client I,1000,2027-02-22,Mon 22 Feb,Insurer 4
+7,J,Client J,800,2027-02-23,Tue 23 Feb,Insurer 4
+8,K,Client K,1000,2027-02-24,Wed 24 Feb,Insurer 3
+9,L,Client L,850,2027-02-25,Thu 25 Feb,Insurer 4
+10,M,Client M,700,2027-02-26,Fri 26 Feb,Insurer 4
+11,N,Client N,600,2027-02-27,Sat 27 Feb,Insurer 3
+12,O,Client O,500,2027-03-01,Mon 1 Mar,Insurer 3
+13,P,Client P,750,2027-03-02,Tue 2 Mar,Insurer 2
+14,Q,Client Q,400,2027-03-03,Wed 3 Mar,Insurer 2
+15,R,Client R,1100,2027-03-04,Thu 4 Mar,Insurer 2
+16,S,Client S,1050,2027-03-05,Fri 5 Mar,Insurer 1
+17,T,Client T,900,2027-03-06,Sat 6 Mar,Insurer 3
+18,U,Client U,450,2027-03-09,Tue 9 Mar,Insurer 4
+19,V,Client V,1100,2027-03-10,Wed 10 Mar,Insurer 3
+20,W,Client W,700,2027-03-11,Thu 11 Mar,Insurer 4
+21,X,Client X,550,2027-03-12,Fri 12 Mar,Insurer 3
+22,Y,Client Y,1100,2027-03-13,Sat 13 Mar,Insurer 1
+23,A,Client A,12000,2027-03-18,Thu 18 Mar,Insurer 2
+24,B,Client B,9000,2027-03-20,Sat 20 Mar,Insurer 1
+25,C,Client C,6000,2027-03-22,Mon 22 Mar,Insurer 2

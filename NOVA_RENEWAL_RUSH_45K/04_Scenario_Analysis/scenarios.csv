@@ -1,0 +1,10 @@
+scenario,ecards_1_apr,missed_1_apr,coverage_pct,lives_saved_vs_baseline,contract_cost_inr
+1 Baseline,31710,13290,70.47,0,0
+2 Hiring only,40997,4003,91.1,9287,129600
+3 HR template only,33173,11827,73.72,1463,0
+4 Automation only,38692,6308,85.98,6982,0
+5 Hiring + HR template,43343,1657,96.32,11633,129600
+6 Hiring + automation,44455,545,98.79,12745,129600
+7 HR template + automation,40803,4197,90.67,9093,0
+8 Combined strategy,44814,186,99.59,13104,129600
+"8b Combined, hiring decided 5 days late (11 Mar)",44614,386,99.14,12904,100800
